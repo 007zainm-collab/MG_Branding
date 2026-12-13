@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="1920" height="480" role="img" aria-label="Mg Pack Primary Logo">
+  <title>Mg Pack — Primary Horizontal Logo</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;display=swap');
+      .mg-heavy { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; fill: #432c40; letter-spacing: -2.8px; }
+      .mg-light { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; fill: #432c40; letter-spacing: -2px; }
+      .mg-sub   { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; fill: #756b71; letter-spacing: 3.2px; }
+    </style>
+  </defs>
+
+  <!-- Emblem Mark -->
+  <g transform="translate(20, 22)">
+    <rect x="0" y="0" width="116" height="116" rx="22" fill="#432c40"/>
+    <rect x="7" y="7" width="102" height="102" rx="16" fill="none" stroke="#ae7959" stroke-opacity="0.32" stroke-width="1.25"/>
+    <path d="M23 87 V29 H35.5 L58 55 L80.5 29 H93 V65 H81.5 V45.5 L58 72 L34.5 45.5 V87 Z" fill="#f8f6f3"/>
+    <rect x="81.5" y="75.5" width="11.5" height="11.5" rx="2.2" fill="#ae7959"/>
+  </g>
+
+  <!-- Subtle Vertical Hairline Divider -->
+  <line x1="164" y1="36" x2="164" y2="124" stroke="#e8d9dc" stroke-width="2"/>
+
+  <!-- Editorial Wordmark matching mgpack.com.au -->
+  <text x="192" y="96" font-size="72" class="mg-heavy">Mg</text>
+  <!-- Signature Copper Square Dot -->
+  <rect x="309" y="83" width="12" height="12" rx="2.2" fill="#ae7959"/>
+  <text x="333" y="96" font-size="72" class="mg-light">pack</text>
+
+  <!-- Tracked Descriptor -->
+  <text x="194" y="128" font-size="11.5" class="mg-sub">RESTAURANT PACKAGING &amp; KITCHEN SUPPLIES</text>
+</svg>

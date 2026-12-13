@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm" role="img" aria-label="Mg Pack Visiting Card Back — Natural Print Edition">
+  <title>Mg Pack — Visiting Card Back (90x55mm, Uncoated Cotton &amp; Forest Green)</title>
+  <defs>
+    <style>
+      .wm-sm  { font-family: 'Garamond', 'Baskerville Old Face', Georgia, serif; font-weight: 700; font-size: 21px; letter-spacing: 4px; fill: #18392B; }
+      .loc    { font-family: 'Gill Sans MT', 'Century Gothic', sans-serif; font-weight: 400; font-size: 12px; letter-spacing: 3px; fill: #847E72; }
+      .name   { font-family: 'Garamond', 'Baskerville Old Face', Georgia, serif; font-weight: 700; font-size: 31px; letter-spacing: 0.2px; fill: #18392B; }
+      .role   { font-family: 'Garamond', Georgia, serif; font-style: italic; font-size: 18px; fill: #5E6A61; }
+      .k      { font-family: 'Gill Sans MT', 'Century Gothic', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.5px; fill: #A67E37; }
+      .v      { font-family: 'Gill Sans MT', 'Century Gothic', sans-serif; font-weight: 400; font-size: 16.5px; letter-spacing: 0.3px; fill: #18392B; }
+      .cat-h  { font-family: 'Gill Sans MT', 'Century Gothic', sans-serif; font-weight: 700; font-size: 11.5px; letter-spacing: 3px; fill: #A67E37; }
+      .cat-i  { font-family: 'Gill Sans MT', 'Century Gothic', sans-serif; font-weight: 400; font-size: 15.5px; letter-spacing: 0.3px; fill: #3E4D44; }
+      .note   { font-family: 'Garamond', Georgia, serif; font-style: italic; font-size: 15px; fill: #7D776A; }
+    </style>
+  </defs>
+
+  <!-- Single Uninterrupted Warm Cotton Paper Surface -->
+  <rect width="900" height="550" fill="#F6F3EB"/>
+
+  <!-- Top Editorial Header Row -->
+  <g transform="translate(72, 62)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="16,2 30,8.5 30,21.5 16,28 2,21.5 2,8.5" stroke="#18392B" stroke-width="1.8"/>
+    <polyline points="2,8.5 16,15 30,8.5" stroke="#18392B" stroke-width="1.5"/>
+    <line x1="16" y1="15" x2="16" y2="28" stroke="#18392B" stroke-width="1.5"/>
+    <polyline points="9,5.25 23,11.75 23,17.5" stroke="#B88E44" stroke-width="1.9"/>
+  </g>
+  <text x="116" y="84" class="wm-sm">MG PACK</text>
+  <text x="828" y="82" text-anchor="end" class="loc">TARNEIT · MELBOURNE</text>
+
+  <!-- Fine Stationery Rule -->
+  <line x1="72" y1="122" x2="828" y2="122" stroke="#DCD5C6" stroke-width="1.1"/>
+
+  <!-- LEFT COLUMN: Name, Title & Pure-Type Contact Directory (no icon bubbles) -->
+  <text x="72" y="186" class="name">Sales &amp; Kitchen Supply</text>
+  <text x="72" y="216" class="role">Restaurant Packaging &amp; Everyday Essentials</text>
+
+  <!-- Pure Typographic Contact Table -->
+  <g transform="translate(72, 294)">
+    <text x="0" y="0" class="k">T</text>
+    <text x="34" y="0" class="v">+61 433 867 879</text>
+
+    <text x="0" y="38" class="k">E</text>
+    <text x="34" y="38" class="v">contact@mgpack.com.au</text>
+
+    <text x="0" y="76" class="k">W</text>
+    <text x="34" y="76" class="v">mgpack.com.au</text>
+
+    <text x="0" y="114" class="k">A</text>
+    <text x="34" y="114" class="v">491 Derrimut Rd</text>
+    <text x="34" y="138" class="v" fill="#636D65" font-size="15">Tarneit VIC 3209, Australia</text>
+  </g>
+
+  <!-- Quiet Vertical Hairline Divider -->
+  <line x1="576" y1="164" x2="576" y2="466" stroke="#DCD5C6" stroke-width="1.1"/>
+
+  <!-- RIGHT COLUMN: Understated Supply List -->
+  <text x="614" y="182" class="cat-h">CORE SUPPLIES</text>
+
+  <g transform="translate(614, 224)">
+    <text x="0" y="0" class="cat-i">Plastic Containers</text>
+    <text x="0" y="36" class="cat-i">Aluminum Foil &amp; Trays</text>
+    <text x="0" y="72" class="cat-i">Food-Handling Gloves</text>
+    <text x="0" y="108" class="cat-i">Kitchen Cling Wrap</text>
+  </g>
+
+  <line x1="614" y1="382" x2="656" y2="382" stroke="#B88E44" stroke-width="1.2"/>
+  <text x="614" y="420" class="note">The essentials behind</text>
+  <text x="614" y="443" class="note">every great service.</text>
+</svg>

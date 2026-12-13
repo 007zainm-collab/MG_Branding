@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="1600" height="1440" role="img" aria-label="Mg Pack Stacked Seal Logo">
+  <title>Mg Pack — Stacked Editorial Logo</title>
+  <defs>
+    <style>
+      .wordmark { font-family: 'Garamond', 'Baskerville Old Face', 'Palatino Linotype', Georgia, serif; font-weight: 700; fill: #18392B; letter-spacing: 6px; }
+      .subline  { font-family: 'Gill Sans MT', 'Century Gothic', 'Trebuchet MS', sans-serif; font-weight: 400; fill: #636E66; letter-spacing: 3.2px; }
+      .italic   { font-family: 'Garamond', 'Palatino Linotype', Georgia, serif; font-style: italic; fill: #9D7838; }
+    </style>
+  </defs>
+
+  <rect width="400" height="360" fill="#F6F3EB"/>
+
+  <!-- Centered Folded Carton Mark -->
+  <g transform="translate(148, 56)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="52,8 96,29 96,67 52,88 8,67 8,29" stroke="#18392B" stroke-width="3.2"/>
+    <polyline points="8,29 52,50 96,29" stroke="#18392B" stroke-width="2.5"/>
+    <line x1="52" y1="50" x2="52" y2="88" stroke="#18392B" stroke-width="2.5"/>
+    <polyline points="30,18.5 74,39.5 74,55" stroke="#B88E44" stroke-width="3.6"/>
+    <circle cx="74" cy="60.5" r="2.2" fill="#B88E44" stroke="none"/>
+  </g>
+
+  <text x="203" y="216" font-size="46" text-anchor="middle" class="wordmark">MG PACK</text>
+  <line x1="162" y1="238" x2="238" y2="238" stroke="#B88E44" stroke-width="1.4"/>
+  <text x="201" y="266" font-size="11" text-anchor="middle" class="subline">RESTAURANT PACKAGING &amp; SUPPLIES</text>
+  <text x="200" y="294" font-size="16" text-anchor="middle" class="italic">Melbourne, Australia</text>
+</svg>

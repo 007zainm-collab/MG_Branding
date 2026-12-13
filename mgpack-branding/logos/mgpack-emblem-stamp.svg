@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="1200" height="1200" role="img" aria-label="Mg Pack Stamp Emblem">
+  <title>Mg Pack — Box Stamp / Single-Color Mark</title>
+  <!-- Clean outline frame for corrugated cartons, thermal labels, and foil stamping -->
+  <rect x="6" y="6" width="108" height="108" rx="20" fill="none" stroke="#432c40" stroke-width="4.5"/>
+  <!-- Architectural folded-pack M monogram -->
+  <path d="M27 88 V32 H39 L60 56.5 L81 32 H93 V66.5 H82 V48 L60 73 L38 48 V88 Z" fill="#432c40"/>
+  <!-- Signature square seal dot -->
+  <rect x="82" y="76.5" width="11" height="11.5" rx="2" fill="#ae7959"/>
+</svg>

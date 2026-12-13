@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="1200" height="1200" role="img" aria-label="Mg Pack Emblem Logo">
+  <title>Mg Pack — Brand Emblem</title>
+  <!-- Deep Aubergine rounded hospitality badge -->
+  <rect x="4" y="4" width="112" height="112" rx="22" fill="#432c40"/>
+  <!-- Subtle warm copper inner hairline -->
+  <rect x="11" y="11" width="98" height="98" rx="16" fill="none" stroke="#ae7959" stroke-opacity="0.32" stroke-width="1.25"/>
+  <!-- Architectural folded-pack M monogram in Warm Paper -->
+  <path d="M26 89 V31 H38.5 L60 56.5 L81.5 31 H94 V67 H82.5 V47.5 L60 73.5 L37.5 47.5 V89 Z" fill="#f8f6f3"/>
+  <!-- Signature Warm Copper square seal dot -->
+  <rect x="82.5" y="77.5" width="11.5" height="11.5" rx="2.2" fill="#ae7959"/>
+</svg>

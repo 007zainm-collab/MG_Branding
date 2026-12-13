@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="1440" height="1440" role="img" aria-label="Mg Pack Stacked Logo">
+  <title>Mg Pack — Stacked Logo</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;display=swap');
+      .mg-heavy { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; fill: #432c40; letter-spacing: -2.2px; }
+      .mg-light { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; fill: #432c40; letter-spacing: -1.6px; }
+      .mg-sub   { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; fill: #756b71; letter-spacing: 2.6px; }
+    </style>
+  </defs>
+
+  <!-- Warm Paper Background -->
+  <rect width="360" height="360" rx="20" fill="#f8f6f3"/>
+
+  <!-- Centered Emblem -->
+  <g transform="translate(114, 42)">
+    <rect x="0" y="0" width="132" height="132" rx="26" fill="#432c40"/>
+    <rect x="8" y="8" width="116" height="116" rx="19" fill="none" stroke="#ae7959" stroke-opacity="0.34" stroke-width="1.4"/>
+    <path d="M26 99 V33 H40.5 L66 62.5 L91.5 33 H106 V74 H93 V51.5 L66 82 L39 51.5 V99 Z" fill="#f8f6f3"/>
+    <rect x="93" y="86" width="13" height="13" rx="2.5" fill="#ae7959"/>
+  </g>
+
+  <!-- Centered Wordmark -->
+  <text x="62" y="246" font-size="60" class="mg-heavy">Mg</text>
+  <rect x="160" y="235" width="10" height="10" rx="2" fill="#ae7959"/>
+  <text x="179" y="246" font-size="60" class="mg-light">pack</text>
+
+  <!-- Fine Copper Rule -->
+  <line x1="145" y1="270" x2="215" y2="270" stroke="#ae7959" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Two-line Tracked Tagline -->
+  <text x="180" y="298" font-size="10.5" text-anchor="middle" class="mg-sub">RESTAURANT PACKAGING</text>
+  <text x="180" y="316" font-size="10.5" text-anchor="middle" class="mg-sub">&amp; KITCHEN SUPPLIES</text>
+</svg>

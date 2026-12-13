@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" width="1200" height="1040" role="img" aria-label="Mg Pack Carton Mark">
+  <title>Mg Pack — Folded Carton Mark (Forest Green &amp; Burnished Gold)</title>
+  <!-- Pure architectural isometric takeaway carton linework (no app-icon box) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer carton shell -->
+    <polygon points="60,14 102,34 102,70 60,90 18,70 18,34" stroke="#18392B" stroke-width="3.2"/>
+    <!-- Front lid fold & center corner seam -->
+    <polyline points="18,34 60,54 102,34" stroke="#18392B" stroke-width="2.6"/>
+    <line x1="60" y1="54" x2="60" y2="90" stroke="#18392B" stroke-width="2.6"/>
+    <!-- Burnished Gold tuck-seal band across lid & front-right rim (exact isometric slope) -->
+    <polyline points="39,24 81,44 81,59" stroke="#B88E44" stroke-width="3.6"/>
+    <!-- Subtle gold notch accent at bottom of tuck tab -->
+    <circle cx="81" cy="64.5" r="2.2" fill="#B88E44" stroke="none"/>
+  </g>
+</svg>

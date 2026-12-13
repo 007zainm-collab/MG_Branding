@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm" role="img" aria-label="Mg Pack Visiting Card Front — Forest &amp; Gold">
+  <title>Mg Pack — Visiting Card Front (Forest &amp; Burnished Gold, 90x55mm)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+      .font-base { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .eyebrow   { font-weight: 700; font-size: 16px; letter-spacing: 3px; }
+      .wm-heavy  { font-weight: 800; font-size: 86px; letter-spacing: -3.2px; fill: #F7F5EE; }
+      .wm-light  { font-weight: 500; font-size: 86px; letter-spacing: -2.2px; fill: #F7F5EE; }
+      .tagline   { font-weight: 600; font-size: 21px; letter-spacing: -0.4px; }
+      .url       { font-weight: 700; font-size: 17px; letter-spacing: 1.6px; fill: #E2C37E; }
+    </style>
+    <clipPath id="cardClip"><rect x="0" y="0" width="900" height="550"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="550" fill="#16382C"/>
+    <path d="M580 -40 L940 -40 L940 340 L760 175 L580 340 Z" fill="#214A3B" opacity="0.55"/>
+    <path d="M640 550 L900 320 L900 550 Z" fill="#102A21" opacity="0.72"/>
+    <text x="64" y="76" class="font-base eyebrow" fill="#E2C37E">MG / 001</text>
+    <line x1="172" y1="70" x2="226" y2="70" stroke="#355A4B" stroke-width="1.5"/>
+    <text x="836" y="76" text-anchor="end" class="font-base eyebrow" fill="#9CB5A8">MELBOURNE · AUSTRALIA</text>
+    <g transform="translate(178, 198)">
+      <rect x="0" y="0" width="122" height="122" rx="24" fill="#F7F5EE"/>
+      <path d="M24 91 V31 H37 L61 58 L85 31 H98 V69 H86 V48.5 L61 76 L36 48.5 V91 Z" fill="#16382C"/>
+      <rect x="86" y="79" width="12" height="12" rx="2.4" fill="#C69B4B"/>
+      <line x1="152" y1="18" x2="152" y2="104" stroke="#355A4B" stroke-width="1.6"/>
+      <text x="182" y="88" class="font-base wm-heavy">Mg</text>
+      <rect x="322" y="73" width="14" height="14" rx="2.6" fill="#E2C37E"/>
+      <text x="350" y="88" class="font-base wm-light">pack</text>
+    </g>
+    <line x1="64" y1="448" x2="836" y2="448" stroke="#355A4B" stroke-width="1.5"/>
+    <text x="64" y="492" class="font-base tagline">
+      <tspan fill="#F7F5EE">Good food. </tspan>
+      <tspan fill="#E2C37E">Great packaging.</tspan>
+    </text>
+    <text x="836" y="492" text-anchor="end" class="font-base url">mgpack.com.au</text>
+  </g>
+</svg>

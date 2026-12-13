@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="1920" height="480" role="img" aria-label="Mg Pack Forest &amp; Gold Primary Logo">
+  <title>Mg Pack — Forest &amp; Burnished Gold Primary Logo</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;display=swap');
+      .mg-heavy { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; fill: #16382C; letter-spacing: -2.8px; }
+      .mg-light { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; fill: #16382C; letter-spacing: -2px; }
+      .mg-sub   { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; fill: #5E6F68; letter-spacing: 3.2px; }
+    </style>
+  </defs>
+  <g transform="translate(20, 22)">
+    <rect x="0" y="0" width="116" height="116" rx="22" fill="#16382C"/>
+    <rect x="7" y="7" width="102" height="102" rx="16" fill="none" stroke="#C69B4B" stroke-opacity="0.4" stroke-width="1.3"/>
+    <path d="M23 87 V29 H35.5 L58 55 L80.5 29 H93 V65 H81.5 V45.5 L58 72 L34.5 45.5 V87 Z" fill="#F7F5EE"/>
+    <rect x="81.5" y="75.5" width="11.5" height="11.5" rx="2.2" fill="#C69B4B"/>
+  </g>
+  <line x1="164" y1="36" x2="164" y2="124" stroke="#E4EAE3" stroke-width="2.2"/>
+  <text x="192" y="96" font-size="72" class="mg-heavy">Mg</text>
+  <rect x="309" y="83" width="12" height="12" rx="2.2" fill="#C69B4B"/>
+  <text x="333" y="96" font-size="72" class="mg-light">pack</text>
+  <text x="194" y="128" font-size="11.5" class="mg-sub">RESTAURANT PACKAGING &amp; KITCHEN SUPPLIES</text>
+</svg>

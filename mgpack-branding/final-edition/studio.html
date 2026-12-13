@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mg Pack — Visiting Card &amp; Logo Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #efede8;
+      color: #1c2420;
+      padding: 40px 24px 72px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid #dad6cc;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #9e7a36;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: #16382c;
+    }
+    .sub { font-size: 14px; color: #5f6863; margin-top: 4px; }
+    .spec-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: #4b5550;
+      background: #e4e1d9;
+      padding: 7px 12px;
+      border-radius: 5px;
+    }
+
+    /* Palette Bar */
+    .palette-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .pal-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #6b706c;
+      margin-right: 4px;
+    }
+    .pal-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 6px;
+      border: 1px solid #d5d1c7;
+      background: #faf9f6;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #262e29;
+      cursor: pointer;
+    }
+    .pal-btn.active {
+      border-color: #16382c;
+      background: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      font-weight: 800;
+    }
+    .dots { display: inline-flex; gap: 3px; }
+    .dots span { width: 11px; height: 11px; border-radius: 50%; display: block; border: 1px solid rgba(0,0,0,0.12); }
+
+    /* Logo Strip */
+    .sec-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #7c7566;
+      margin-bottom: 12px;
+    }
+    .logo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 34px;
+    }
+    @media (max-width: 820px) { .logo-grid { grid-template-columns: 1fr; } }
+    .logo-box {
+      border-radius: 8px;
+      padding: 26px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 150px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .logo-box svg { width: 100%; max-width: 390px; height: auto; display: block; }
+
+    /* Visiting Cards Stage */
+    .cards-stage {
+      background: #e1ddd4;
+      padding: 32px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    @media (max-width: 860px) { .cards-grid { grid-template-columns: 1fr; } }
+    .card-frame {
+      aspect-ratio: 90 / 55;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    .card-frame svg { width: 100%; height: 100%; display: block; }
+    .card-cap {
+      margin-top: 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #5e615c;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Name, Designation & Contact Customizer */
+    .panel {
+      background: #ffffff;
+      border: 1px solid #dad6cc;
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .panel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .toggle-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #16382c;
+      background: #f3f1eb;
+      padding: 8px 13px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .toggle-wrap input { width: 16px; height: 16px; accent-color: #16382c; cursor: pointer; }
+
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 820px) { .fields { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) { .fields { grid-template-columns: 1fr; } }
+
+    .field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      color: #6a706c;
+      margin-bottom: 5px;
+    }
+    .field input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid #d5d1c7;
+      border-radius: 5px;
+      background: #faf9f6;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: #1a2420;
+    }
+    .field input:disabled {
+      opacity: 0.45;
+      background: #eceae4;
+      cursor: not-allowed;
+    }
+    .field input:focus {
+      outline: 2px solid #c69b4b;
+      border-color: #c69b4b;
+      background: #ffffff;
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 6px;
+      border: 1px solid #16382c;
+      background: #ffffff;
+      color: #16382c;
+      cursor: pointer;
+    }
+    .btn:hover { background: #f4f2ec; }
+    .btn.solid { background: #16382c; color: #f7f5ee; }
+    .btn.solid:hover { background: #204c3c; }
+
+    /* Print-Only Exact 90x55mm + 3mm Bleed + Crop Marks Engine */
+    #printMount { display: none; }
+    @page { size: 108mm 73mm; margin: 0; }
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      body { padding: 0; background: #ffffff; }
+      .wrap { display: none !important; }
+      #printMount { display: block !important; }
+      .p-sheet {
+        position: relative;
+        width: 108mm;
+        height: 73mm;
+        background: #ffffff;
+        overflow: hidden;
+        page-break-after: always;
+        break-after: page;
+      }
+      .p-sheet:last-child { page-break-after: auto; break-after: auto; }
+      .p-bleed { position: absolute; left: 6mm; top: 6mm; width: 96mm; height: 61mm; overflow: hidden; }
+      .p-trim  { position: absolute; left: 3mm; top: 3mm; width: 90mm; height: 55mm; }
+      .p-trim svg { width: 90mm; height: 55mm; display: block; }
+      .crop { position: absolute; background: #1a1a1a; z-index: 20; }
+      .crop-h { height: 0.2mm; width: 4.5mm; }
+      .crop-v { width: 0.2mm; height: 4.5mm; }
+      .tl-h { left: 1mm; top: 9mm; }    .tl-v { left: 9mm; top: 1mm; }
+      .tr-h { right: 1mm; top: 9mm; }   .tr-v { right: 9mm; top: 1mm; }
+      .bl-h { left: 1mm; bottom: 9mm; } .bl-v { left: 9mm; bottom: 1mm; }
+      .br-h { right: 1mm; bottom: 9mm; }.br-v { right: 9mm; bottom: 1mm; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="kicker">Mg Pack · Clean Print Visiting Card &amp; Logo</div>
+        <h1>Retained Logo &amp; Font · Natural Print Layout</h1>
+        <p class="sub">Original <strong>Mg. pack</strong> logo and Manrope typography with clean negative space — no AI badges, no numbered lists, no icon clutter.</p>
+      </div>
+      <div class="spec-tag">AU Standard · 90 × 55 mm · 3 mm Bleed Print</div>
+    </header>
+
+    <div class="palette-bar" id="paletteBar">
+      <span class="pal-label">Palette:</span>
+    </div>
+
+    <div class="sec-label">Logo Lockups</div>
+    <section class="logo-grid">
+      <div class="logo-box" id="logoLightMount"></div>
+      <div class="logo-box" id="logoDarkMount"></div>
+    </section>
+
+    <div class="sec-label">Visiting Card Preview (90 × 55 mm)</div>
+    <section class="cards-stage">
+      <div class="cards-grid">
+        <div>
+          <div class="card-frame" id="frontMount"></div>
+          <div class="card-cap"><span>Front</span><span>90 × 55 mm</span></div>
+        </div>
+        <div>
+          <div class="card-frame" id="backMount"></div>
+          <div class="card-cap"><span>Back</span><span>90 × 55 mm</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-top">
+        <div>
+          <div class="sec-label" style="margin-bottom:2px;">Card Details · Name &amp; Designation</div>
+          <p style="font-size:13px;color:#5f6863;">Add a person's Name &amp; Designation or switch it off for a general company card. Print/Save PDF exports at exact 90 × 55 mm + 3 mm bleed.</p>
+        </div>
+        <label class="toggle-wrap">
+          <input type="checkbox" id="usePerson" checked />
+          Include Name &amp; Designation
+        </label>
+      </div>
+
+      <div class="fields">
+        <div class="field">
+          <label for="inName">Name</label>
+          <input id="inName" type="text" value="Your Name" placeholder="e.g. Ayesh Patel" />
+        </div>
+        <div class="field">
+          <label for="inDesig">Designation</label>
+          <input id="inDesig" type="text" value="Director" placeholder="e.g. Sales Manager" />
+        </div>
+        <div class="field">
+          <label for="inPhone">Phone</label>
+          <input id="inPhone" type="text" value="+61 433 867 879" />
+        </div>
+        <div class="field">
+          <label for="inEmail">Email</label>
+          <input id="inEmail" type="text" value="contact@mgpack.com.au" />
+        </div>
+        <div class="field">
+          <label for="inAddr1">Address Line 1</label>
+          <input id="inAddr1" type="text" value="491 Derrimut Rd" />
+        </div>
+        <div class="field">
+          <label for="inAddr2">Address Line 2</label>
+          <input id="inAddr2" type="text" value="Tarneit VIC 3209, Australia" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn solid" id="btnPrint" type="button">Print / Save Print-Ready PDF (90 × 55 mm + Bleed)</button>
+        <button class="btn" id="dlLogo" type="button">Download Logo SVG ↓</button>
+        <button class="btn" id="dlFront" type="button">Download Front SVG ↓</button>
+        <button class="btn" id="dlBack" type="button">Download Back SVG ↓</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hidden Print-Ready 2-Page Sheet (populated live with current palette, name & designation) -->
+  <div id="printMount"></div>
+
+  <script>
+    const PALETTES = [
+      { id: 'forest-gold', name: 'Forest & Gold', primary: '#16382C', accent: '#C69B4B', accentText: '#B0873E', accentDarkBg: '#E2C37E', paper: '#F7F5EE', ruleLight: '#DDD9CE', ruleDark: '#2D5244', muted: '#5E6F68', itemText: '#254035' },
+      { id: 'emerald-champagne', name: 'Emerald & Champagne', primary: '#0F4C3A', accent: '#C9A23F', accentText: '#AD872C', accentDarkBg: '#EAD286', paper: '#FAF9F5', ruleLight: '#DCE2DD', ruleDark: '#256651', muted: '#566E66', itemText: '#1F4B3D' },
+      { id: 'olive-brass', name: 'Olive & Antique Brass', primary: '#2F3B28', accent: '#B98D46', accentText: '#9F7735', accentDarkBg: '#DFC28C', paper: '#F8F5EC', ruleLight: '#DFD9CA', ruleDark: '#4B5942', muted: '#676C5C', itemText: '#3A4633' },
+      { id: 'navy-gold', name: 'Midnight Navy & Gold', primary: '#17273D', accent: '#C89B4F', accentText: '#AD833B', accentDarkBg: '#E4C68B', paper: '#F8F7F4', ruleLight: '#DADEE3', ruleDark: '#2E435F', muted: '#5D6B7B', itemText: '#26384F' },
+      { id: 'espresso-copper', name: 'Espresso & Copper Gold', primary: '#24201E', accent: '#C4834D', accentText: '#AD6F3C', accentDarkBg: '#E2B68E', paper: '#F7F5F2', ruleLight: '#DFD9D2', ruleDark: '#443D39', muted: '#6E6662', itemText: '#38322F' },
+      { id: 'burgundy-gold', name: 'Burgundy & Gold', primary: '#4A1E2D', accent: '#C79F59', accentText: '#AD8641', accentDarkBg: '#E3C78F', paper: '#F9F6F2', ruleLight: '#E1D7D9', ruleDark: '#6B3B4B', muted: '#756268', itemText: '#552C3A' },
+      { id: 'site-original', name: 'Original Site (Aubergine)', primary: '#432C40', accent: '#AE7959', accentText: '#AE7959', accentDarkBg: '#D9B6A0', paper: '#F8F6F3', ruleLight: '#E2D8DC', ruleDark: '#63485F', muted: '#756B71', itemText: '#4F394C' }
+    ];
+
+    let active = PALETTES[0];
+    const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+    function svgLogoLight(p) {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="1800" height="480">
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="112" height="112" rx="20" fill="${p.primary}"/>
+    <path d="M22 84 V28 H34 L56 53 L78 28 H90 V62.5 H79 V44 L56 69.5 L33 44 V84 Z" fill="${p.paper}"/>
+    <rect x="79" y="73" width="11" height="11" rx="2" fill="${p.accent}"/>
+  </g>
+  <text x="166" y="96" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="72" letter-spacing="-2.8" fill="${p.primary}">Mg</text>
+  <rect x="283" y="83" width="12" height="12" rx="2.2" fill="${p.accent}"/>
+  <text x="307" y="96" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="72" letter-spacing="-2" fill="${p.primary}">pack</text>
+  <text x="168" y="128" font-family="Manrope, Segoe UI, sans-serif" font-weight="700" font-size="11.2" letter-spacing="3" fill="${p.muted}">RESTAURANT PACKAGING &amp; KITCHEN SUPPLIES</text>
+</svg>`;
+    }
+
+    function svgLogoDark(p) {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="1800" height="480">
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="112" height="112" rx="20" fill="${p.paper}"/>
+    <path d="M22 84 V28 H34 L56 53 L78 28 H90 V62.5 H79 V44 L56 69.5 L33 44 V84 Z" fill="${p.primary}"/>
+    <rect x="79" y="73" width="11" height="11" rx="2" fill="${p.accent}"/>
+  </g>
+  <text x="166" y="96" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="72" letter-spacing="-2.8" fill="${p.paper}">Mg</text>
+  <rect x="283" y="83" width="12" height="12" rx="2.2" fill="${p.accentDarkBg}"/>
+  <text x="307" y="96" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="72" letter-spacing="-2" fill="${p.paper}">pack</text>
+  <text x="168" y="128" font-family="Manrope, Segoe UI, sans-serif" font-weight="700" font-size="11.2" letter-spacing="3" fill="${p.accentDarkBg}">RESTAURANT PACKAGING &amp; KITCHEN SUPPLIES</text>
+</svg>`;
+    }
+
+    function svgFront(p) {
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm">
+  <rect width="900" height="550" fill="${p.primary}"/>
+  <g transform="translate(200, 184)">
+    <rect x="0" y="0" width="114" height="114" rx="20" fill="${p.paper}"/>
+    <path d="M22.5 85.5 V28.5 H34.8 L57 54 L79.2 28.5 H91.5 V64 H80.2 V45 L57 71 L33.8 45 V85.5 Z" fill="${p.primary}"/>
+    <rect x="80.2" y="74.2" width="11.3" height="11.3" rx="2.2" fill="${p.accent}"/>
+    <text x="148" y="84" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="82" letter-spacing="-3" fill="${p.paper}">Mg</text>
+    <rect x="282" y="70" width="13.5" height="13.5" rx="2.5" fill="${p.accentDarkBg}"/>
+    <text x="309" y="84" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="82" letter-spacing="-2" fill="${p.paper}">pack</text>
+  </g>
+  <line x1="72" y1="446" x2="828" y2="446" stroke="${p.ruleDark}" stroke-width="1.2"/>
+  <text x="72" y="488" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="19" letter-spacing="-0.2">
+    <tspan fill="${p.paper}">Good food. </tspan>
+    <tspan fill="${p.accentDarkBg}">Great packaging.</tspan>
+  </text>
+  <text x="828" y="488" text-anchor="end" font-family="Manrope, Segoe UI, sans-serif" font-weight="600" font-size="16" letter-spacing="1.2" fill="${p.accentDarkBg}">mgpack.com.au</text>
+</svg>`;
+    }
+
+    function svgBack(p) {
+      const usePerson = document.getElementById('usePerson').checked;
+      const name  = esc(document.getElementById('inName').value.trim() || 'Your Name');
+      const desig = esc(document.getElementById('inDesig').value.trim());
+      const phone = esc(document.getElementById('inPhone').value.trim());
+      const email = esc(document.getElementById('inEmail').value.trim());
+      const addr1 = esc(document.getElementById('inAddr1').value.trim());
+      const addr2 = esc(document.getElementById('inAddr2').value.trim());
+
+      const headingBlock = usePerson
+        ? `<text x="68" y="182" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="28" letter-spacing="-0.7" fill="${p.primary}">${name}</text>
+           <text x="68" y="210" font-family="Manrope, Segoe UI, sans-serif" font-weight="600" font-size="15" letter-spacing="0.2" fill="${p.accentText}">${desig}</text>`
+        : `<text x="68" y="184" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="25" letter-spacing="-0.6" fill="${p.primary}">Sales &amp; Kitchen Supply</text>
+           <text x="68" y="210" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="14.5" fill="${p.muted}">Everyday hospitality essentials</text>`;
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm">
+  <rect width="900" height="550" fill="${p.paper}"/>
+  <g transform="translate(68, 56)">
+    <rect x="0" y="0" width="38" height="38" rx="7.5" fill="${p.primary}"/>
+    <path d="M7.5 28.5 V9.5 H11.6 L19 18 L26.4 9.5 H30.5 V21.4 H26.7 V15 L19 23.6 L11.3 15 V28.5 Z" fill="${p.paper}"/>
+    <rect x="26.7" y="24.7" width="3.8" height="3.8" rx="0.8" fill="${p.accent}"/>
+    <text x="50" y="29" font-family="Manrope, Segoe UI, sans-serif" font-weight="800" font-size="32" letter-spacing="-1.3" fill="${p.primary}">Mg</text>
+    <rect x="103" y="23" width="5.5" height="5.5" rx="1.2" fill="${p.accent}"/>
+    <text x="115" y="29" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="32" letter-spacing="-0.9" fill="${p.primary}">pack</text>
+  </g>
+  <text x="832" y="80" text-anchor="end" font-family="Manrope, Segoe UI, sans-serif" font-weight="600" font-size="12" letter-spacing="1.8" fill="${p.muted}">RESTAURANT PACKAGING &amp; SUPPLIES</text>
+  <line x1="68" y1="120" x2="832" y2="120" stroke="${p.ruleLight}" stroke-width="1.1"/>
+  ${headingBlock}
+  <g transform="translate(68, 286)" font-family="Manrope, Segoe UI, sans-serif">
+    <text x="0" y="0" font-weight="800" font-size="12.5" letter-spacing="1.2" fill="${p.accentText}">T</text>
+    <text x="34" y="0" font-weight="500" font-size="16" fill="${p.primary}">${phone}</text>
+    <text x="0" y="38" font-weight="800" font-size="12.5" letter-spacing="1.2" fill="${p.accentText}">E</text>
+    <text x="34" y="38" font-weight="500" font-size="16" fill="${p.primary}">${email}</text>
+    <text x="0" y="76" font-weight="800" font-size="12.5" letter-spacing="1.2" fill="${p.accentText}">W</text>
+    <text x="34" y="76" font-weight="500" font-size="16" fill="${p.primary}">mgpack.com.au</text>
+    <text x="0" y="114" font-weight="800" font-size="12.5" letter-spacing="1.2" fill="${p.accentText}">A</text>
+    <text x="34" y="114" font-weight="500" font-size="16" fill="${p.primary}">${addr1}</text>
+    <text x="34" y="138" font-weight="500" font-size="14.5" fill="${p.muted}">${addr2}</text>
+  </g>
+  <line x1="564" y1="162" x2="564" y2="466" stroke="${p.ruleLight}" stroke-width="1.1"/>
+  <text x="602" y="180" font-family="Manrope, Segoe UI, sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.6" fill="${p.accentText}">OUR RANGE</text>
+  <g transform="translate(602, 224)" font-family="Manrope, Segoe UI, sans-serif" font-weight="600" font-size="15.5" fill="${p.itemText}">
+    <text x="0" y="0">Plastic Containers</text>
+    <text x="0" y="36">Aluminum Foil &amp; Trays</text>
+    <text x="0" y="72">Food-Handling Gloves</text>
+    <text x="0" y="108">Cling Wrap</text>
+  </g>
+  <line x1="602" y1="382" x2="642" y2="382" stroke="${p.accent}" stroke-width="1.5"/>
+  <text x="602" y="420" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="13.5" fill="${p.muted}">The essentials behind</text>
+  <text x="602" y="442" font-family="Manrope, Segoe UI, sans-serif" font-weight="500" font-size="13.5" fill="${p.muted}">every great service.</text>
+</svg>`;
+    }
+
+    function renderAll() {
+      const usePerson = document.getElementById('usePerson').checked;
+      document.getElementById('inName').disabled = !usePerson;
+      document.getElementById('inDesig').disabled = !usePerson;
+
+      const lightBox = document.getElementById('logoLightMount');
+      const darkBox  = document.getElementById('logoDarkMount');
+      lightBox.style.background = active.paper;
+      darkBox.style.background  = active.primary;
+      lightBox.innerHTML = svgLogoLight(active);
+      darkBox.innerHTML  = svgLogoDark(active);
+
+      const frontSvg = svgFront(active);
+      const backSvg  = svgBack(active);
+      document.getElementById('frontMount').innerHTML = frontSvg;
+      document.getElementById('backMount').innerHTML  = backSvg;
+
+      // Sync print-ready 2-page bleed sheet
+      const crops = `
+        <span class="crop crop-h tl-h"></span><span class="crop crop-v tl-v"></span>
+        <span class="crop crop-h tr-h"></span><span class="crop crop-v tr-v"></span>
+        <span class="crop crop-h bl-h"></span><span class="crop crop-v bl-v"></span>
+        <span class="crop crop-h br-h"></span><span class="crop crop-v br-v"></span>`;
+      document.getElementById('printMount').innerHTML = `
+        <section class="p-sheet">${crops}<div class="p-bleed" style="background:${active.primary}"><div class="p-trim">${frontSvg}</div></div></section>
+        <section class="p-sheet">${crops}<div class="p-bleed" style="background:${active.paper}"><div class="p-trim">${backSvg}</div></div></section>`;
+    }
+
+    const bar = document.getElementById('paletteBar');
+    PALETTES.forEach((p, idx) => {
+      const b = document.createElement('button');
+      b.className = 'pal-btn' + (idx === 0 ? ' active' : '');
+      b.type = 'button';
+      b.innerHTML = `<span class="dots"><span style="background:${p.primary}"></span><span style="background:${p.accent}"></span></span>${p.name}`;
+      b.addEventListener('click', () => {
+        active = p;
+        bar.querySelectorAll('.pal-btn').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        renderAll();
+      });
+      bar.appendChild(b);
+    });
+
+    ['usePerson','inName','inDesig','inPhone','inEmail','inAddr1','inAddr2'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderAll);
+      document.getElementById(id).addEventListener('change', renderAll);
+    });
+
+    function dl(content, name) {
+      const blob = new Blob([content], { type: 'image/svg+xml;charset=utf-8' });
+      const u = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = u; a.download = name; a.click();
+      URL.revokeObjectURL(u);
+    }
+
+    document.getElementById('btnPrint').addEventListener('click', () => window.print());
+    document.getElementById('dlLogo').addEventListener('click', () => dl(svgLogoLight(active), `mgpack-logo-${active.id}.svg`));
+    document.getElementById('dlFront').addEventListener('click', () => dl(svgFront(active), `mgpack-card-front-${active.id}.svg`));
+    document.getElementById('dlBack').addEventListener('click', () => dl(svgBack(active), `mgpack-card-back-${active.id}.svg`));
+
+    renderAll();
+  </script>
+</body>
+</html>

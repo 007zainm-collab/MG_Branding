@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mg Pack — Print-Ready Visiting Card (90×55mm + 3mm Bleed)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Exact Australian Standard Business Card: 90mm × 55mm + 3mm bleed each side = 96mm × 61mm */
+    /* Sheet includes 6mm outer margin for crop marks => 108mm × 73mm */
+    @page {
+      size: 108mm 73mm;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #e9e4df;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12mm;
+      padding: 10mm 0;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        gap: 0;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+
+    .sheet {
+      position: relative;
+      width: 108mm;
+      height: 73mm;
+      background: #ffffff;
+      box-shadow: 0 8px 28px rgba(67, 44, 64, 0.14);
+      overflow: hidden;
+    }
+
+    /* Full-bleed area: 96mm × 61mm centered inside 108mm × 73mm (offset 6mm) */
+    .bleed-box {
+      position: absolute;
+      left: 6mm;
+      top: 6mm;
+      width: 96mm;
+      height: 61mm;
+      overflow: hidden;
+    }
+
+    /* Trim area: 90mm × 55mm centered inside bleed (offset 3mm inside bleed) */
+    .trim-box {
+      position: absolute;
+      left: 3mm;
+      top: 3mm;
+      width: 90mm;
+      height: 55mm;
+    }
+
+    /* Printer Crop Marks (located at trim boundaries: x=9mm & 99mm, y=9mm & 64mm) */
+    .crop {
+      position: absolute;
+      background: #1a1a1a;
+      z-index: 20;
+    }
+    .crop-h { height: 0.2mm; width: 4.5mm; }
+    .crop-v { width: 0.2mm; height: 4.5mm; }
+
+    /* Top-Left */
+    .tl-h { left: 1mm; top: 9mm; }
+    .tl-v { left: 9mm; top: 1mm; }
+    /* Top-Right */
+    .tr-h { right: 1mm; top: 9mm; }
+    .tr-v { right: 9mm; top: 1mm; }
+    /* Bottom-Left */
+    .bl-h { left: 1mm; bottom: 9mm; }
+    .bl-v { left: 9mm; bottom: 1mm; }
+    /* Bottom-Right */
+    .br-h { right: 1mm; bottom: 9mm; }
+    .br-v { right: 9mm; bottom: 1mm; }
+
+    /* Front Full-Bleed Background */
+    .front-bleed {
+      background: #432c40;
+    }
+
+    /* Back Full-Bleed Split Background */
+    .back-bleed {
+      background: linear-gradient(90deg, #f8f6f3 0%, #f8f6f3 61.25%, #e8d9dc 61.25%, #e8d9dc 100%);
+    }
+    .back-bleed::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3.7mm;
+      background: linear-gradient(90deg, #432c40 0%, #432c40 61.25%, #ae7959 61.25%, #ae7959 100%);
+    }
+
+    .card-svg {
+      display: block;
+      width: 90mm;
+      height: 55mm;
+    }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1: FRONT (90×55mm Trim + 3mm Full Bleed + Crop Marks) -->
+  <section class="sheet" aria-label="Visiting Card Front">
+    <span class="crop crop-h tl-h"></span><span class="crop crop-v tl-v"></span>
+    <span class="crop crop-h tr-h"></span><span class="crop crop-v tr-v"></span>
+    <span class="crop crop-h bl-h"></span><span class="crop crop-v bl-v"></span>
+    <span class="crop crop-h br-h"></span><span class="crop crop-v br-v"></span>
+
+    <div class="bleed-box front-bleed">
+      <div class="trim-box">
+        <img class="card-svg" src="mgpack-card-front.svg" alt="Mg Pack Visiting Card Front" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: BACK (90×55mm Trim + 3mm Full Bleed + Crop Marks) -->
+  <section class="sheet" aria-label="Visiting Card Back">
+    <span class="crop crop-h tl-h"></span><span class="crop crop-v tl-v"></span>
+    <span class="crop crop-h tr-h"></span><span class="crop crop-v tr-v"></span>
+    <span class="crop crop-h bl-h"></span><span class="crop crop-v bl-v"></span>
+    <span class="crop crop-h br-h"></span><span class="crop crop-v br-v"></span>
+
+    <div class="bleed-box back-bleed">
+      <div class="trim-box">
+        <img class="card-svg" src="mgpack-card-back.svg" alt="Mg Pack Visiting Card Back" />
+      </div>
+    </div>
+  </section>
+</body>
+</html>

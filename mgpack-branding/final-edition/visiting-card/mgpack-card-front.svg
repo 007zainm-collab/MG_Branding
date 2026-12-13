@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm" role="img" aria-label="Mg Pack Visiting Card Front">
+  <title>Mg Pack — Visiting Card Front (90x55mm, Restored Tonal Background)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+      .font-base { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .wm-heavy  { font-weight: 800; font-size: 82px; letter-spacing: -3px; fill: #F7F5EE; }
+      .wm-light  { font-weight: 500; font-size: 82px; letter-spacing: -2px; fill: #F7F5EE; }
+      .tagline   { font-weight: 500; font-size: 19px; letter-spacing: -0.2px; }
+      .url       { font-weight: 600; font-size: 16px; letter-spacing: 1.2px; fill: #E2C37E; }
+    </style>
+    <clipPath id="cardClip"><rect width="900" height="550"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="550" fill="#16382C"/>
+    <!-- Restored tonal geometric architectural fold background -->
+    <path d="M580 -40 L940 -40 L940 340 L760 175 L580 340 Z" fill="#214A3B" opacity="0.55"/>
+    <path d="M640 550 L900 320 L900 550 Z" fill="#102A21" opacity="0.72"/>
+
+    <g transform="translate(206, 184)">
+      <rect x="0" y="0" width="114" height="114" rx="20" fill="#F7F5EE"/>
+      <path d="M22.5 85.5 V28.5 H34.8 L57 54 L79.2 28.5 H91.5 V64 H80.2 V45 L57 71 L33.8 45 V85.5 Z" fill="#16382C"/>
+      <rect x="80.2" y="74.2" width="11.3" height="11.3" rx="2.2" fill="#C69B4B"/>
+
+      <text x="148" y="84" class="font-base wm-heavy">Mg</text>
+      <!-- Signature square dot slightly overlapping lower-right of 'g' -->
+      <rect x="268" y="70" width="14" height="14" rx="2.5" fill="#E2C37E"/>
+      <text x="296" y="84" class="font-base wm-light">pack</text>
+    </g>
+
+    <line x1="72" y1="446" x2="828" y2="446" stroke="#2D5244" stroke-width="1.2"/>
+    <text x="72" y="488" class="font-base tagline">
+      <tspan fill="#F7F5EE">Good food. </tspan>
+      <tspan fill="#E2C37E">Great packaging.</tspan>
+    </text>
+    <text x="828" y="488" text-anchor="end" class="font-base url">mgpack.com.au</text>
+  </g>
+</svg>

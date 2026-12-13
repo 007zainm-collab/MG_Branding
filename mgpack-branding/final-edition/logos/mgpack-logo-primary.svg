@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="1800" height="480" role="img" aria-label="Mg Pack Logo — Forest Green &amp; Gold">
+  <title>Mg Pack — Primary Logo (Dot Slightly Overlapping g)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;display=swap');
+      .mg-heavy { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; fill: #16382C; letter-spacing: -2.8px; }
+      .mg-light { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; fill: #16382C; letter-spacing: -2px; }
+      .mg-sub   { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; fill: #5E6F68; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="112" height="112" rx="20" fill="#16382C"/>
+    <path d="M22 84 V28 H34 L56 53 L78 28 H90 V62.5 H79 V44 L56 69.5 L33 44 V84 Z" fill="#F7F5EE"/>
+    <rect x="79" y="73" width="11" height="11" rx="2" fill="#C69B4B"/>
+  </g>
+
+  <text x="166" y="96" font-size="72" class="mg-heavy">Mg</text>
+  <!-- Signature square dot slightly overlapping lower-right of 'g' -->
+  <rect x="271" y="83" width="12.5" height="12.5" rx="2.2" fill="#C69B4B"/>
+  <text x="296" y="96" font-size="72" class="mg-light">pack</text>
+
+  <text x="168" y="128" font-size="11.2" class="mg-sub">RESTAURANT PACKAGING &amp; KITCHEN SUPPLIES</text>
+</svg>

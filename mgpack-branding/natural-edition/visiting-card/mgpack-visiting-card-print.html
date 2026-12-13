@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mg Pack — Natural Print Visiting Card (90×55mm + 3mm Bleed)</title>
+  <style>
+    @page { size: 108mm 73mm; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body {
+      background: #e5e0d6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12mm;
+      padding: 10mm 0;
+    }
+    @media print {
+      body { background: #ffffff; gap: 0; padding: 0; }
+      .sheet { box-shadow: none !important; page-break-after: always; break-after: page; }
+      .sheet:last-child { page-break-after: auto; break-after: auto; }
+    }
+    .sheet {
+      position: relative;
+      width: 108mm;
+      height: 73mm;
+      background: #ffffff;
+      box-shadow: 0 10px 28px rgba(24, 57, 43, 0.14);
+      overflow: hidden;
+    }
+    .bleed-box { position: absolute; left: 6mm; top: 6mm; width: 96mm; height: 61mm; overflow: hidden; }
+    .trim-box  { position: absolute; left: 3mm; top: 3mm; width: 90mm; height: 55mm; }
+    .crop { position: absolute; background: #1a1a1a; z-index: 20; }
+    .crop-h { height: 0.2mm; width: 4.5mm; }
+    .crop-v { width: 0.2mm; height: 4.5mm; }
+    .tl-h { left: 1mm; top: 9mm; }    .tl-v { left: 9mm; top: 1mm; }
+    .tr-h { right: 1mm; top: 9mm; }   .tr-v { right: 9mm; top: 1mm; }
+    .bl-h { left: 1mm; bottom: 9mm; } .bl-v { left: 9mm; bottom: 1mm; }
+    .br-h { right: 1mm; bottom: 9mm; }.br-v { right: 9mm; bottom: 1mm; }
+    .front-bleed { background: #18392B; }
+    .back-bleed  { background: #F6F3EB; }
+    .card-svg { display: block; width: 90mm; height: 55mm; }
+  </style>
+</head>
+<body>
+  <section class="sheet" aria-label="Visiting Card Front">
+    <span class="crop crop-h tl-h"></span><span class="crop crop-v tl-v"></span>
+    <span class="crop crop-h tr-h"></span><span class="crop crop-v tr-v"></span>
+    <span class="crop crop-h bl-h"></span><span class="crop crop-v bl-v"></span>
+    <span class="crop crop-h br-h"></span><span class="crop crop-v br-v"></span>
+    <div class="bleed-box front-bleed">
+      <div class="trim-box">
+        <img class="card-svg" src="mgpack-card-front.svg" alt="Mg Pack Visiting Card Front" />
+      </div>
+    </div>
+  </section>
+  <section class="sheet" aria-label="Visiting Card Back">
+    <span class="crop crop-h tl-h"></span><span class="crop crop-v tl-v"></span>
+    <span class="crop crop-h tr-h"></span><span class="crop crop-v tr-v"></span>
+    <span class="crop crop-h bl-h"></span><span class="crop crop-v bl-v"></span>
+    <span class="crop crop-h br-h"></span><span class="crop crop-v br-v"></span>
+    <div class="bleed-box back-bleed">
+      <div class="trim-box">
+        <img class="card-svg" src="mgpack-card-back.svg" alt="Mg Pack Visiting Card Back" />
+      </div>
+    </div>
+  </section>
+</body>
+</html>

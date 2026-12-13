@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="90mm" height="55mm" role="img" aria-label="Mg Pack Visiting Card Back">
+  <title>Mg Pack — Visiting Card Back (90x55mm, Bare Icons &amp; Overlapping Dot)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+      .font-base { font-family: 'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .wm-heavy  { font-weight: 800; font-size: 32px; letter-spacing: -1.3px; fill: #16382C; }
+      .wm-light  { font-weight: 500; font-size: 32px; letter-spacing: -0.9px; fill: #16382C; }
+      .top-sub   { font-weight: 600; font-size: 12px; letter-spacing: 1.8px; fill: #5E6F68; }
+      .name      { font-weight: 800; font-size: 28px; letter-spacing: -0.7px; fill: #16382C; }
+      .desig     { font-weight: 600; font-size: 15px; letter-spacing: 0.2px; fill: #AD843A; }
+      .val-b     { font-weight: 600; font-size: 16px; fill: #16382C; }
+      .val       { font-weight: 500; font-size: 16px; fill: #16382C; }
+      .val-sub   { font-weight: 500; font-size: 14.5px; fill: #5E6F68; }
+      .range-h   { font-weight: 700; font-size: 11.5px; letter-spacing: 2.6px; fill: #AD843A; }
+      .range-i   { font-weight: 600; font-size: 15.5px; fill: #233F34; }
+      .note      { font-weight: 500; font-size: 13.5px; fill: #5E6F68; }
+    </style>
+  </defs>
+
+  <rect width="900" height="550" fill="#F7F5EE"/>
+
+  <!-- Compact Header Logo (dot slightly overlapping 'g') -->
+  <g transform="translate(68, 56)">
+    <rect x="0" y="0" width="38" height="38" rx="7.5" fill="#16382C"/>
+    <path d="M7.5 28.5 V9.5 H11.6 L19 18 L26.4 9.5 H30.5 V21.4 H26.7 V15 L19 23.6 L11.3 15 V28.5 Z" fill="#F7F5EE"/>
+    <rect x="26.7" y="24.7" width="3.8" height="3.8" rx="0.8" fill="#C69B4B"/>
+    <text x="50" y="29" class="font-base wm-heavy">Mg</text>
+    <rect x="97.5" y="23" width="5.8" height="5.8" rx="1.2" fill="#C69B4B"/>
+    <text x="109.5" y="29" class="font-base wm-light">pack</text>
+  </g>
+  <text x="832" y="80" text-anchor="end" class="font-base top-sub">RESTAURANT PACKAGING &amp; SUPPLIES</text>
+  <line x1="68" y1="120" x2="832" y2="120" stroke="#DCD9CE" stroke-width="1.1"/>
+
+  <text x="68" y="182" class="font-base name">Your Name</text>
+  <text x="68" y="210" class="font-base desig">Director</text>
+
+  <!-- Contact List with Clean Bare Thin-Stroke Icons -->
+  <g transform="translate(68, 266)">
+    <!-- Phone -->
+    <g transform="translate(0, 0)">
+      <path d="M4.2 2.5 C4.2 2.5 6.4 2.5 7 3.8 L8.3 6.7 C8.7 7.6 8.3 8.5 7.5 9 L6.4 9.8 C7.4 11.9 9.1 13.6 11.2 14.6 L12 13.5 C12.5 12.7 13.4 12.3 14.3 12.7 L17.2 14 C18.5 14.6 18.5 16.8 18.5 16.8 C18.5 18.2 17.4 19.3 16 19.3 C8.7 19.3 1.7 12.3 1.7 5 C1.7 3.6 2.8 2.5 4.2 2.5 Z" fill="none" stroke="#AD843A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="16" class="font-base val-b">+61 433 867 879</text>
+    </g>
+    <!-- Email -->
+    <g transform="translate(0, 42)">
+      <rect x="1.5" y="3.5" width="17.5" height="13" rx="2" fill="none" stroke="#AD843A" stroke-width="1.75"/>
+      <path d="M2.2 4.8 L10.25 11.2 L18.3 4.8" fill="none" stroke="#AD843A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="15.5" class="font-base val">contact@mgpack.com.au</text>
+    </g>
+    <!-- Website -->
+    <g transform="translate(0, 84)">
+      <circle cx="10.25" cy="10.25" r="8.5" fill="none" stroke="#AD843A" stroke-width="1.7"/>
+      <ellipse cx="10.25" cy="10.25" rx="3.9" ry="8.5" fill="none" stroke="#AD843A" stroke-width="1.5"/>
+      <line x1="1.75" y1="10.25" x2="18.75" y2="10.25" stroke="#AD843A" stroke-width="1.5"/>
+      <text x="38" y="15.5" class="font-base val">mgpack.com.au</text>
+    </g>
+    <!-- Address -->
+    <g transform="translate(0, 126)">
+      <path d="M10.25 19.2 C10.25 19.2 16.8 13.4 16.8 8.2 C16.8 4.6 13.9 1.7 10.25 1.7 C6.6 1.7 3.7 4.6 3.7 8.2 C3.7 13.4 10.25 19.2 10.25 19.2 Z" fill="none" stroke="#AD843A" stroke-width="1.75" stroke-linejoin="round"/>
+      <circle cx="10.25" cy="8.2" r="2.3" fill="#AD843A"/>
+      <text x="38" y="12" class="font-base val">491 Derrimut Rd</text>
+      <text x="38" y="34" class="font-base val-sub">Tarneit VIC 3209, Australia</text>
+    </g>
+  </g>
+
+  <line x1="564" y1="162" x2="564" y2="466" stroke="#DCD9CE" stroke-width="1.1"/>
+
+  <text x="602" y="180" class="font-base range-h">OUR RANGE</text>
+  <g transform="translate(602, 224)">
+    <text x="0" y="0" class="font-base range-i">Plastic Containers</text>
+    <text x="0" y="36" class="font-base range-i">Aluminum Foil &amp; Trays</text>
+    <text x="0" y="72" class="font-base range-i">Food-Handling Gloves</text>
+    <text x="0" y="108" class="font-base range-i">Cling Wrap</text>
+  </g>
+  <line x1="602" y1="382" x2="642" y2="382" stroke="#C69B4B" stroke-width="1.5"/>
+  <text x="602" y="420" class="font-base note">The essentials behind</text>
+  <text x="602" y="442" class="font-base note">every great service.</text>
+</svg>
