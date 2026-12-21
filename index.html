@@ -857,15 +857,15 @@
       <div class="editor-grid">
         <div class="field">
           <label for="inName">Name</label>
-          <input id="inName" type="text" value="Your Name" placeholder="e.g. Ayesh Patel" />
+          <input id="inName" type="text" value="Ziaur Rahman, Mohammad" placeholder="e.g. Ziaur Rahman, Mohammad" />
         </div>
         <div class="field">
           <label for="inDesig">Designation</label>
-          <input id="inDesig" type="text" value="Director" placeholder="e.g. Sales Manager" />
+          <input id="inDesig" type="text" value="Manager" placeholder="e.g. Manager" />
         </div>
         <div class="field">
           <label for="inPhone1">Mobile Number 1</label>
-          <input id="inPhone1" type="text" value="+61 433 867 879" placeholder="+61 4XX XXX XXX" />
+          <input id="inPhone1" type="text" value="+61 433 283 181" placeholder="+61 4XX XXX XXX" />
         </div>
         <div class="field">
           <label for="inPhone2">Mobile Number 2 (Optional)</label>
@@ -881,11 +881,11 @@
         </div>
         <div class="field">
           <label for="inAddr1">Address Line 1</label>
-          <input id="inAddr1" type="text" value="491 Derrimut Rd" />
+          <input id="inAddr1" type="text" value="Derrimut Rd" />
         </div>
         <div class="field">
           <label for="inAddr2">Address Line 2</label>
-          <input id="inAddr2" type="text" value="Tarneit VIC 3209, Australia" />
+          <input id="inAddr2" type="text" value="Tarneit VIC 3029, Australia" />
         </div>
       </div>
 
@@ -895,10 +895,11 @@
       <div class="editor-subgrid">
         <div class="field">
           <label for="inRangeItems">Our Range List (One Item Per Line)</label>
-          <textarea id="inRangeItems" rows="4">Plastic Containers
+          <textarea id="inRangeItems" rows="5">Plastic Containers
 Aluminum Foil &amp; Trays
 Food-Handling Gloves
-Cling Wrap</textarea>
+Cling Wrap
+Others..</textarea>
           <div class="field-note">Supports 1–6 lines; updates both the Visiting Card and A4 Letterhead footer live.</div>
         </div>
 
@@ -911,18 +912,18 @@ Cling Wrap</textarea>
           <div style="height:10px;"></div>
           <label for="inLogoSizeNum">&ldquo;MG. Pack&rdquo; Font Size (Any Size %)</label>
           <div class="size-control-row">
-            <input id="inLogoSizeRange" type="range" min="50" max="160" step="1" value="80" aria-label="MG Pack Font Size Slider" />
+            <input id="inLogoSizeRange" type="range" min="50" max="160" step="1" value="115" aria-label="MG Pack Font Size Slider" />
             <div class="size-num-wrap">
-              <input id="inLogoSizeNum" type="number" min="40" max="200" step="1" value="80" aria-label="MG Pack Font Size Percent" />
+              <input id="inLogoSizeNum" type="number" min="40" max="200" step="1" value="115" aria-label="MG Pack Font Size Percent" />
               <span>%</span>
             </div>
           </div>
           <div class="size-presets" id="logoSizePresets">
             <button type="button" class="size-preset-btn" data-size="70">70%</button>
-            <button type="button" class="size-preset-btn active" data-size="80">XS 80%</button>
+            <button type="button" class="size-preset-btn" data-size="80">XS 80%</button>
             <button type="button" class="size-preset-btn" data-size="90">S 90%</button>
             <button type="button" class="size-preset-btn" data-size="100">M 100%</button>
-            <button type="button" class="size-preset-btn" data-size="115">L 115%</button>
+            <button type="button" class="size-preset-btn active" data-size="115">L 115%</button>
             <button type="button" class="size-preset-btn" data-size="130">XL 130%</button>
           </div>
         </div>
@@ -1429,7 +1430,7 @@ Cling Wrap</textarea>
         rangeTitle: document.getElementById('inRangeTitle').value.trim() || 'OUR RANGE',
         rangeItems: rangeItems.length ? rangeItems : ['Plastic Containers'],
         logoFont: getFontById(document.getElementById('inLogoFont').value),
-        logoSizeScale: Math.max(0.4, Math.min(2.0, (parseFloat(document.getElementById('inLogoSizeNum').value) || 80) / 100)),
+        logoSizeScale: Math.max(0.4, Math.min(2.0, (parseFloat(document.getElementById('inLogoSizeNum').value) || 115) / 100)),
         cardFont: getFontById(document.getElementById('inCardFont').value)
       };
     }
@@ -1998,7 +1999,7 @@ Cling Wrap</textarea>
 
     function buildSocialBannerSvg(p, d, width, height) {
       const web = esc(d.web || 'mgpack.com.au');
-      const phone = esc(d.phone1 || '+61 433 867 879');
+      const phone = esc(d.phone1 || '+61 433 283 181');
       const clipId = `bn_${p.id}_${width}_${height}`;
       // Compute proportional lockup inside banner safe-zone
       const baseFs = Math.round(Math.min(width * 0.068, height * 0.22));
@@ -3059,7 +3060,7 @@ Cling Wrap</textarea>
       updateAll();
     });
     sizeNum.addEventListener('input', () => {
-      const v = Math.max(40, Math.min(200, Number(sizeNum.value) || 80));
+      const v = Math.max(40, Math.min(200, Number(sizeNum.value) || 115));
       sizeRange.value = Math.max(50, Math.min(160, v));
       syncSizePresets(v);
       updateAll();
